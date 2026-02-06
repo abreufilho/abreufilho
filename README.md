@@ -1,11 +1,12 @@
-# Antonio Abreu Filho
+## **[Antonio Abreu Filho](https://abreufilho.com.br)**
 
 > Product builder. Geospatial engineer. PhD candidate.
 
 > First lines of code in 2006 — automating bots for [Tibia](https://tibia.com). Same energy, bigger problems.
 
-[![Website](https://img.shields.io/badge/Website-abreufilho.com.br-blue)](https://abreufilho.com.br)
-[![GitHub](https://img.shields.io/badge/GitHub-abreufilho-181717?logo=github)](https://github.com/abreufilho)
+
+
+<img src="assets/tibia-char.gif" width="">
 
 
 ## Now
@@ -66,9 +67,6 @@
 ![Rasterio](https://img.shields.io/badge/Rasterio-306998)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-306998)
 ![PostGIS](https://img.shields.io/badge/PostGIS-336791?logo=postgresql&logoColor=white)
-
-
-## Tibia
 
 ### Resume
 
