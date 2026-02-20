@@ -6,7 +6,7 @@
 
 
 
-<img src="assets/tibia-char.gif" width="">
+<img src="public/tibia-char.gif" width="">
 
 
 ## Now
@@ -45,12 +45,14 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 
 ### Agentic AI
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-191919?logo=anthropic&logoColor=orange)
-![OpenAI Codex](https://img.shields.io/badge/Codex_CLI-412991?logo=openai&logoColor=white)
+![Codex CLI](public/badges/codex-cli.svg)
 ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-8E75B2?logo=googlegemini&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?logo=openrouter&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-2EA043?logo=github&logoColor=white)
 
 ### ML & Data Science
@@ -63,10 +65,11 @@
 ### GIS & RS
 
 ![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
-![GDAL](https://img.shields.io/badge/GDAL-5CAE58)
-![Rasterio](https://img.shields.io/badge/Rasterio-306998)
-![GeoPandas](https://img.shields.io/badge/GeoPandas-306998)
+![GDAL](https://img.shields.io/badge/GDAL-5CAE58?logo=gdal&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-306998?logo=geopandas&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-336791?logo=postgresql&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
+![Traccar](https://img.shields.io/badge/Traccar-333333?logo=traccar&logoColor=white)
 
 ### Resume
 
